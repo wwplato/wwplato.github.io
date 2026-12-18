@@ -26,6 +26,7 @@ Education
 
 Professional Experience
 -----
+* Mueunjae Endowed Chair Professor, POSTECH, South Korea, 2026 - 
 * Associate Professor, POSTECH, South Korea, 2023 - 
 * Assistant Professor, POSTECH, South Korea, 2020 - 2023
   * Graduate School of Artificial Intelligence (GSAI)
