@@ -9,7 +9,13 @@ author_profile: true
 2027
 ------
 
-Seungjoo Lee, Minjae Jeong, Jaejin Lee, **Won Hwa Kim**, "GuardFlow: Image Immunization via Trajectory Disruption against Flow-Based Image Editing", *International Conference on Representation Learning* (**ICLR**), 2027.
+Seungjoo Lee\*, Minjae Jeong\*, Jaejin Lee, **Won Hwa Kim**, "GuardFlow: Image Immunization via Trajectory Disruption against Flow-Based Image Editing", *International Conference on Representation Learning* (**ICLR**), 2027. [\*: equal contribution]
+
+Yechan Hwang, Jaeyoon Sim, Jaejin Lee, **Won Hwa Kim**, "HyperCAPE: Learning Higher-Order Keypoint Structures for Category-Agnostic Pose Estimation", *International Conference on Representation Learning* (**ICLR**), 2027.
+
+Jaeyoon Sim, Yechan Hwang, Guorong Wu, **Won Hwa Kim**, "Energy-Driven Higher-Order Graph State Evolution for Brain Network Analysis", *International Conference on Representation Learning* (**ICLR**), 2027.
+
+Yechan Hwang, Minjae Jeong, Jaeyoon Sim, Guorong Wu, **Won Hwa Kim**, "Mixture of Wavelets on Simplicial Complex for Analysis of Brain Connectome with Neurodegeneration", *International Conference on Representation Learning* (**ICLR**), 2027.
 
 2026
 ------
