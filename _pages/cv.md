@@ -47,7 +47,7 @@ Professional Experience
 
 Honors
 -----
-* Outstanding Healthy Laboratory (Grand Award, 1nd place), POSTECH Human Right Center, 2025
+* Outstanding Healthy Laboratory (Grand Award, 1nd place), POSTECH Human Right Center, 2026
 * 2 Outstanding Paper Awards (Silver and Bronze), IPIU, 2026
 * Best Paper Award (with Nvidia DGX Spark), MICCAI GRAIL Workshop, 2025
 * Outstanding Healthy Laboratory (Excellence Award, 2nd place), POSTECH Human Right Center, 2025
