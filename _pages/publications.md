@@ -6,6 +6,11 @@ author_profile: true
 ---
 
 
+2027
+------
+
+Seungjoo Lee, Minjae Jeong, Jaejin Lee, **Won Hwa Kim**, "GuardFlow: Image Immunization via Trajectory Disruption against Flow-Based Image Editing", *International Conference on Representation Learning* (**ICLR**), 2027.
+
 2026
 ------
 
